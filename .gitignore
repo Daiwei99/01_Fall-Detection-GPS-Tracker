@@ -1,0 +1,36 @@
+# ===== Office 临时锁定文件 =====
+~$*
+
+# ===== 压缩包 =====
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# ===== 可执行文件 / 安装程序 / 库文件 =====
+*.exe
+*.dll
+*.msi
+*.bin
+
+# ===== Office 文档（体积大的二进制，非代码）=====
+*.docx
+*.doc
+*.pptx
+*.ppt
+*.xlsx
+*.xls
+*.bmpr
+
+# ===== 软件本体，不是项目代码 =====
+Resource/balsamiqmockups_jb51/
+
+# ===== 编译产物 / 依赖（常见，防止以后误传）=====
+node_modules/
+build/
+dist/
+*.o
+*.obj
+Debug/
+Release/
