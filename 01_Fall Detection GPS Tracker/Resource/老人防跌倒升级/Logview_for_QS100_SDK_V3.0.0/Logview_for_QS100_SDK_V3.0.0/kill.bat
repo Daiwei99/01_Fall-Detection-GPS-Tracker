@@ -1,0 +1,1 @@
+taskkill /f /im dts.exe /im  LogView.exe

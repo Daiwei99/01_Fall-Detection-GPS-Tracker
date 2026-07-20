@@ -1,0 +1,23 @@
+1. 拷贝src目录和interface目录下的代码到自己项目中，使用Keil工具进行管理
+    从interface中拷贝的代码文件名改一下，去掉template
+2. 修改driver_llcc68.c代码的L1261行，增加代码：llcc68_irq_handler(handle);
+3. 修改driver_llcc68.h代码的L393行，增加代码：uint8_t receive_buf_length;
+4. 修改driver_llcc68.c代码的L558行, 增加代码：handle->receive_buf_length = payload_length_rx;
+5. 参考example目录中的代码补全自己项目中的Int接口层代码
+    自己项目中的接口代码只需要增加6个函数声明即可
+    init
+    deinit
+    setReceiveMode
+    setSendMode
+    Send
+    Receive
+    
+   具体代码参考example代码即可
+    init : 自己实现函数的关联，默认情况下，需要设定接收数据模式
+    deinit ：
+    setReceiveMode ：注意，需要由STM32引脚进行使能控制
+    setSendMode ：注意，需要由STM32引脚进行使能控制
+    Send ： 需要设定发送数据模式，并且发送数据完毕后，需要恢复成接收模式
+    Receive ：
+6. 完成LoRa接口层的代码
+    debug_print : 参考printf代码进行改造

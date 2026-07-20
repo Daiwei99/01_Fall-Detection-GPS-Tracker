@@ -1,0 +1,68 @@
+Log 2022-05-09 12:48:36;main Start ShowItemData
+Log 2022-05-09 12:48:42;main Stop ShowItemData
+Log 2022-05-09 12:48:42;main Start ShowItemData
+Log 2022-05-09 12:48:42;CloseSockets
+Log 2022-05-09 12:48:43;CreateTraceSocket success
+Log 2022-05-09 12:48:58;filter Start ShowItemData
+Log 2022-05-09 12:48:59;filter Start ShowItemData
+Log 2022-05-09 12:48:59;filter Start ShowItemData
+Log 2022-05-09 12:56:33;filter Stop ShowItemData
+Log 2022-05-09 12:56:33;filter Stop ShowItemData
+Log 2022-05-09 12:56:33;filter Stop ShowItemData
+Log 2022-05-09 12:56:33;main Stop ShowItemData
+Log 2022-05-09 12:56:33;main Start ShowItemData
+Log 2022-05-09 12:56:33;Start RenewFile
+Log 2022-05-09 12:56:33;Stop RenewFile
+Log 2022-05-09 12:59:48;main Stop ShowItemData
+Log 2022-05-09 12:59:48;main Start ShowItemData
+Log 2022-05-09 12:59:48;Start RenewFile
+Log 2022-05-09 12:59:48;Stop RenewFile
+Log 2022-05-09 13:00:02;filter Start ShowItemData
+Log 2022-05-09 13:00:02;filter Start ShowItemData
+Log 2022-05-09 13:00:02;filter Start ShowItemData
+Log 2022-05-09 13:02:15;filter Stop ShowItemData
+Log 2022-05-09 13:02:15;filter Stop ShowItemData
+Log 2022-05-09 13:02:15;filter Stop ShowItemData
+Log 2022-05-09 13:02:15;main Stop ShowItemData
+Log 2022-05-09 13:02:15;main Start ShowItemData
+Log 2022-05-09 13:02:15;Start RenewFile
+Log 2022-05-09 13:02:15;Stop RenewFile
+Log 2022-05-09 13:02:16;filter Start ShowItemData
+Log 2022-05-09 13:02:16;filter Start ShowItemData
+Log 2022-05-09 13:02:17;filter Start ShowItemData
+Log 2022-05-09 13:33:00;filter Stop ShowItemData
+Log 2022-05-09 13:33:01;filter Stop ShowItemData
+Log 2022-05-09 13:33:01;filter Stop ShowItemData
+Log 2022-05-09 13:33:01;main Stop ShowItemData
+Log 2022-05-09 13:33:01;main Start ShowItemData
+Log 2022-05-09 13:33:01;Start RenewFile
+Log 2022-05-09 13:33:01;Stop RenewFile
+Log 2022-05-09 13:37:49;filter Start ShowItemData
+Log 2022-05-09 13:37:49;filter Start ShowItemData
+Log 2022-05-09 13:37:50;filter Start ShowItemData
+Log 2022-05-09 14:42:07;filter Stop ShowItemData
+Log 2022-05-09 14:42:07;filter Stop ShowItemData
+Log 2022-05-09 14:42:07;filter Stop ShowItemData
+Log 2022-05-09 14:42:07;main Stop ShowItemData
+Log 2022-05-09 14:42:07;main Start ShowItemData
+Log 2022-05-09 14:42:07;Start RenewFile
+Log 2022-05-09 14:42:07;Stop RenewFile
+Log 2022-05-09 14:42:09;CloseSockets
+Log 2022-05-09 14:42:14;main Stop ShowItemData
+Log 2022-05-09 14:42:14;main Start ShowItemData
+Log 2022-05-09 14:42:14;CloseSockets
+Log 2022-05-09 14:42:14;CreateTraceSocket success
+Log 2022-05-09 14:42:22;filter Start ShowItemData
+Log 2022-05-09 14:42:22;filter Start ShowItemData
+Log 2022-05-09 14:42:23;filter Start ShowItemData
+Log 2022-05-09 17:48:28;main Start ShowItemData
+Log 2022-05-09 17:48:51;main Stop ShowItemData
+Log 2022-05-09 17:49:21;filter Stop ShowItemData
+Log 2022-05-09 17:49:21;filter Stop ShowItemData
+Log 2022-05-09 17:49:21;filter Stop ShowItemData
+Log 2022-05-09 17:49:21;CloseSockets
+Log 2022-05-09 17:49:21;main Stop ShowItemData
+Log 2022-05-09 17:49:36;main Start ShowItemData
+Log 2022-05-09 17:49:47;main Stop ShowItemData
+Log 2022-05-09 17:50:17;main Start ShowItemData
+Log 2022-05-09 20:50:22;main Stop ShowItemData

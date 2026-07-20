@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "wizchip_conf.h": "c",
+        "int_w5500.h": "c",
+        "app_gw.h": "c"
+    }
+}

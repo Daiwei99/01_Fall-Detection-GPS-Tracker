@@ -1,0 +1,18 @@
+Log 2022-04-09 10:12:40;main Start ShowItemData
+Log 2022-04-09 10:14:54;main Stop ShowItemData
+Log 2022-04-09 10:14:54;main Start ShowItemData
+Log 2022-04-09 10:14:54;CloseSockets
+Log 2022-04-09 10:14:56;CreateTraceSocket success
+Log 2022-04-09 10:15:11;filter Start ShowItemData
+Log 2022-04-09 10:16:35;CloseSockets
+Log 2022-04-09 10:17:30;filter Start ShowItemData
+Log 2022-04-09 10:17:31;filter Start ShowItemData
+Log 2022-04-09 10:34:13;filter Stop ShowItemData
+Log 2022-04-09 10:34:13;filter Stop ShowItemData
+Log 2022-04-09 10:34:13;filter Stop ShowItemData
+Log 2022-04-09 10:34:13;main Stop ShowItemData
+Log 2022-04-09 10:34:13;main Start ShowItemData
+Log 2022-04-09 10:34:13;CloseSockets
+Log 2022-04-09 10:34:14;CreateTraceSocket success
+Log 2022-04-09 10:57:28;CloseSockets
+Log 2022-04-09 10:57:29;main Stop ShowItemData

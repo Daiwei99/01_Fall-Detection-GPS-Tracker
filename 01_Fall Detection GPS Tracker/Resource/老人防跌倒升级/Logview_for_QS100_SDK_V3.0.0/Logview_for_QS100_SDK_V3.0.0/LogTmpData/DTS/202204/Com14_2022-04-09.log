@@ -1,0 +1,24 @@
+Log 2022-04-09 10:14:56;dts start
+Log 2022-04-09 10:14:56;1
+Log 2022-04-09 10:14:56;client LogView arrived
+Log 2022-04-09 10:15:51;2
+Log 2022-04-09 10:15:51;DBT_DEVICEREMOVECOMPLETE
+Log 2022-04-09 10:15:57;3
+Log 2022-04-09 10:15:57;DBT_DEVICEARRIVAL
+Log 2022-04-09 10:16:35;DeleteSocket
+Log 2022-04-09 10:16:35;4
+Log 2022-04-09 10:16:35;client LogView remove
+Log 2022-04-09 10:16:35;m_clientInfo.size() == 0
+Log 2022-04-09 10:16:40;stop dts
+Log 2022-04-09 10:16:40;step2  50  39
+Log 2022-04-09 10:34:14;dts start
+Log 2022-04-09 10:34:14;1
+Log 2022-04-09 10:34:14;client LogView arrived
+Log 2022-04-09 10:41:08;2
+Log 2022-04-09 10:41:08;DBT_DEVICEREMOVECOMPLETE
+Log 2022-04-09 10:57:29;DeleteSocket
+Log 2022-04-09 10:57:29;3
+Log 2022-04-09 10:57:29;client LogView remove
+Log 2022-04-09 10:57:29;m_clientInfo.size() == 0
+Log 2022-04-09 10:57:34;stop dts
+Log 2022-04-09 10:57:34;Read data fail!!!

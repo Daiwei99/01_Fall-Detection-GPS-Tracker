@@ -1,0 +1,39 @@
+Log 2024-08-26 16:21:48;dts start
+Log 2024-08-26 16:21:48;1
+Log 2024-08-26 16:21:48;client LogView arrived
+Log 2024-08-26 16:22:39;DeleteSocket
+Log 2024-08-26 16:22:39;2
+Log 2024-08-26 16:22:39;client LogView remove
+Log 2024-08-26 16:22:39;m_clientInfo.size() == 0
+Log 2024-08-26 16:22:44;stop dts
+Log 2024-08-26 16:23:07;dts start
+Log 2024-08-26 16:23:08;1
+Log 2024-08-26 16:23:08;client LogView arrived
+Log 2024-08-26 16:23:33;DeleteSocket
+Log 2024-08-26 16:23:33;2
+Log 2024-08-26 16:23:33;client LogView remove
+Log 2024-08-26 16:23:33;m_clientInfo.size() == 0
+Log 2024-08-26 16:23:38;stop dts
+Log 2024-08-26 16:23:38;Read data fail!!!
+Log 2024-08-26 16:29:16;dts start
+Log 2024-08-26 16:29:17;1
+Log 2024-08-26 16:29:17;client LogView arrived
+Log 2024-08-26 16:30:17;DeleteSocket
+Log 2024-08-26 16:30:17;2
+Log 2024-08-26 16:30:17;client LogView remove
+Log 2024-08-26 16:30:17;m_clientInfo.size() == 0
+Log 2024-08-26 16:30:23;stop dts
+Log 2024-08-26 16:31:55;dts start
+Log 2024-08-26 16:31:56;1
+Log 2024-08-26 16:31:56;client LogView arrived
+Log 2024-08-26 16:32:35;DeleteSocket
+Log 2024-08-26 16:32:35;2
+Log 2024-08-26 16:32:35;client LogView remove
+Log 2024-08-26 16:32:35;m_clientInfo.size() == 0
+Log 2024-08-26 16:32:40;stop dts
+Log 2024-08-26 16:32:54;dts start
+Log 2024-08-26 16:33:15;1
+Log 2024-08-26 16:33:15;COM14 open success 
+Log 2024-08-26 16:34:02;stop dts
+Log 2024-08-26 16:34:05;stop dts
+Log 2024-08-26 16:34:05;Read data fail!!!

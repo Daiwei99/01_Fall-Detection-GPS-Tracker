@@ -1,0 +1,28 @@
+1. 复制Ethernet文件夹中的代码文件
+    socket.c, socket.h
+    wizchip_conf.c wizchip_conf.h
+2. 复制Ethernet/W5500文件夹中的代码文件
+    w5500.c w5500.h
+3. 复制Internet/DHCP文件夹中的代码文件
+    dhcp.c  dhcp.h
+4. 复制Internet/DNS文件夹中的代码文件
+    dns.c  dns.h
+5. 复制Internet/httpServer文件夹中的代码文件
+    httpParser.c    httpParser.h
+    httpServer.c    httpServer.c
+    httpUtil.c      httpUtil.c
+    
+6. 修改wizchip_conf.h，将W5500.h头文件正确包含到项目中
+
+7. 注意：wizchip_conf.h文件需要关注 L75, L153
+
+8. 补全wizchip_conf.c文件中的函数实现
+    wizchip_cs_select
+    wizchip_cs_deselect
+    wizchip_spi_readbyte
+    wizchip_spi_writebyte
+    
+9. 在wizchip_conf.c文件中增加函数实现，改变默认的数据模型(回调函数)
+   reg_wizchip_cris_cbfunc( wizchip_cris_enter, wizchip_cris_exit );
+   reg_wizchip_cs_cbfunc( wizchip_cs_select, wizchip_cs_deselect );
+   reg_wizchip_spi_cbfunc( wizchip_spi_readbyte, wizchip_spi_writebyte );
